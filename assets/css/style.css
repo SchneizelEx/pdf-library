@@ -1,0 +1,147 @@
+/* ==============================================
+   PDF Library - Custom Styles
+   ============================================== */
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --surface: #f7f7fb;
+}
+
+body {
+  font-family: 'Noto Sans Thai', 'Segoe UI', sans-serif;
+  background-color: var(--surface);
+  color: #1f2937;
+}
+
+/* ----- Navbar ----- */
+.main-navbar {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.main-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
+  color: #fff;
+}
+
+/* ----- Hero ----- */
+.hero-section {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+/* ----- Book cards ----- */
+.book-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.book-cover {
+  aspect-ratio: 3 / 4;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book-cover-placeholder {
+  color: #9ca3af;
+  font-size: 2.5rem;
+}
+
+.book-cover-detail {
+  border-radius: 12px;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.badge-category {
+  background-color: #eef2ff;
+  color: var(--primary-dark);
+  font-weight: 500;
+  padding: 0.35em 0.75em;
+  border-radius: 20px;
+}
+
+/* ----- Footer ----- */
+.site-footer {
+  background: #fff;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ----- PDF Reader ----- */
+.reader-toolbar {
+  background: #1f2937;
+  z-index: 1030;
+}
+
+.page-input {
+  width: 55px;
+  text-align: center;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 2px 4px;
+}
+
+.pdf-container {
+  min-height: calc(100vh - 120px);
+  background: #525659;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 12px;
+  overflow: auto;
+}
+
+#pdfCanvas {
+  display: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  background: #fff;
+  max-width: 100%;
+}
+
+/* ----- Admin ----- */
+.admin-thumb {
+  width: 48px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.admin-thumb-placeholder {
+  width: 48px;
+  height: 64px;
+  border-radius: 4px;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+}
